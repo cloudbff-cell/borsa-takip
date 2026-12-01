@@ -45,3 +45,4 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-11-30,16:01,KO,EMİR,165,94.06,15519.9,"3 gün üst üste düştü (-1.7%), 200 gün ort. üstünde; limit = kapanış $95.98 − %2",3 gün düşüş,dip-2026-11-30-KO,emir-dip-2026-11-30-KO
 2026-11-30,16:01,CRM,EMİR,15,195.51,2932.65,"1/3. parça · dipten tepeye %83 yükseliş, tepeden %33 düşüş, 5 seanstır yeni dip yok (dip $179.92), fiyat dibin %7.6 üstünde",orta vade,ov-2026-11-30-CRM-1,emir-ov-2026-11-30-CRM-1
 2026-12-01,09:33,CRM,ALIŞ,15.0,192.07,2881.05,orta vade: 1/3. parça doldu (ort. maliyet $192.07),orta vade,ov-2026-11-30-CRM-1,alis-2ea9c1ee-967d-4bf5-9f65-af7dfb0a14bd
+2026-12-01,13:12,KO,ALIŞ,165,94.05,15518.25,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-11-30-KO,alis-ec4613b7-2ec4-4191-abdb-895bb999128c
