@@ -50,3 +50,4 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-02,09:49,ABBV,SATIŞ,54.0,290.98,15712.92,kâr al (+%2),3 gün düşüş,0f160124-503c-4fbc-be4d-90a167de82c1,satis-2ebfdb57-2ad5-4a0b-abae-402ef31d242b
 2026-12-02,16:01,WMT,EMİR,126,124.11,15637.86,"3 gün üst üste düştü (-4.9%), 200 gün ort. üstünde; limit = kapanış $126.64 − %2",3 gün düşüş,dip-2026-12-02-WMT,emir-dip-2026-12-02-WMT
 2026-12-02,16:01,AAPL,EMİR,45,343.93,15476.85,"3 gün üst üste düştü (-2.1%), 200 gün ort. üstünde; limit = kapanış $350.95 − %2",3 gün düşüş,dip-2026-12-02-AAPL,emir-dip-2026-12-02-AAPL
+2026-12-03,10:37,AAPL,ALIŞ,45,343.92,15476.4,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-02-AAPL,alis-dd04334b-15de-4814-b564-ea22563537e7
