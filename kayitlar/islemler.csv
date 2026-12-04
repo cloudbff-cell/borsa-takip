@@ -52,3 +52,4 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-02,16:01,AAPL,EMİR,45,343.93,15476.85,"3 gün üst üste düştü (-2.1%), 200 gün ort. üstünde; limit = kapanış $350.95 − %2",3 gün düşüş,dip-2026-12-02-AAPL,emir-dip-2026-12-02-AAPL
 2026-12-03,10:37,AAPL,ALIŞ,45,343.92,15476.4,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-02-AAPL,alis-dd04334b-15de-4814-b564-ea22563537e7
 2026-12-04,09:41,AAPL,SATIŞ,45.0,350.85,15788.25,kâr al (+%2),3 gün düşüş,fa4a4287-b0f0-48da-895d-d7cfcf31d148,satis-cb59f3d0-0062-4939-9f32-09c6c66500a1
+2026-12-04,10:28,KO,SATIŞ,165.0,95.94,15830.1,kâr al (+%2),3 gün düşüş,ffa31bfe-90e7-484b-b810-3d7be638d949,satis-18f25ca8-165c-4687-8989-4203af398c49
