@@ -53,3 +53,6 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-03,10:37,AAPL,ALIŞ,45,343.92,15476.4,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-02-AAPL,alis-dd04334b-15de-4814-b564-ea22563537e7
 2026-12-04,09:41,AAPL,SATIŞ,45.0,350.85,15788.25,kâr al (+%2),3 gün düşüş,fa4a4287-b0f0-48da-895d-d7cfcf31d148,satis-cb59f3d0-0062-4939-9f32-09c6c66500a1
 2026-12-04,10:28,KO,SATIŞ,165.0,95.94,15830.1,kâr al (+%2),3 gün düşüş,ffa31bfe-90e7-484b-b810-3d7be638d949,satis-18f25ca8-165c-4687-8989-4203af398c49
+2026-12-04,16:01,WMT,İPTAL,126,124.11,15637.86,limitli alış 2 seansta dolmadı,3 gün düşüş,dip-2026-12-02-WMT,iptal-1d3ea859-fadd-4289-a681-cb7315c7092b
+2026-12-04,16:01,AMZN,EMİR,63,249.43,15714.09,"3 gün üst üste düştü (-3.0%), 200 gün ort. üstünde; limit = kapanış $254.52 − %2",3 gün düşüş,dip-2026-12-04-AMZN,emir-dip-2026-12-04-AMZN
+2026-12-04,16:01,AAPL,EMİR,46,338.95,15591.7,"3 gün üst üste düştü (-1.5%), 200 gün ort. üstünde; limit = kapanış $345.87 − %2",3 gün düşüş,dip-2026-12-04-AAPL,emir-dip-2026-12-04-AAPL
