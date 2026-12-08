@@ -57,3 +57,5 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-04,16:01,AMZN,EMİR,63,249.43,15714.09,"3 gün üst üste düştü (-3.0%), 200 gün ort. üstünde; limit = kapanış $254.52 − %2",3 gün düşüş,dip-2026-12-04-AMZN,emir-dip-2026-12-04-AMZN
 2026-12-04,16:01,AAPL,EMİR,46,338.95,15591.7,"3 gün üst üste düştü (-1.5%), 200 gün ort. üstünde; limit = kapanış $345.87 − %2",3 gün düşüş,dip-2026-12-04-AAPL,emir-dip-2026-12-04-AAPL
 2026-12-07,16:01,COP,EMİR,118,133.28,15727.04,"3 gün üst üste düştü (-3.3%), 200 gün ort. üstünde; limit = kapanış $136.01 − %2",3 gün düşüş,dip-2026-12-07-COP,emir-dip-2026-12-07-COP
+2026-12-08,16:01,AAPL,İPTAL,46,338.95,15591.7,limitli alış 2 seansta dolmadı,3 gün düşüş,dip-2026-12-04-AAPL,iptal-7698ec6d-fd3c-4c85-8e78-f3ab2326bd46
+2026-12-08,16:01,AMZN,İPTAL,63,249.43,15714.09,limitli alış 2 seansta dolmadı,3 gün düşüş,dip-2026-12-04-AMZN,iptal-7dc40e58-876e-4916-a641-f517fad462ee
