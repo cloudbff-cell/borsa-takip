@@ -64,3 +64,4 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-09,16:01,COST,EMİR,14,1059.62,14834.68,"3 gün üst üste düştü (-2.1%), 200 gün ort. üstünde; limit = kapanış $1,081.25 − %2",3 gün düşüş,dip-2026-12-09-COST,emir-dip-2026-12-09-COST
 2026-12-09,16:01,GILD,EMİR,94,168.14,15805.16,"3 gün üst üste düştü (-1.9%), 200 gün ort. üstünde; limit = kapanış $171.57 − %2",3 gün düşüş,dip-2026-12-09-GILD,emir-dip-2026-12-09-GILD
 2026-12-09,16:01,CRM,EMİR,17,176.51,3000.67,"2/3. parça · dipten tepeye %83 yükseliş, tepeden %37 düşüş, 4 seanstır yeni dip yok (dip $167.88), fiyat dibin %4.1 üstünde",orta vade,ov-2026-12-09-CRM-2,emir-ov-2026-12-09-CRM-2
+2026-12-10,09:30,CRM,ALIŞ,7.0,172.18,1205.26,orta vade: 2/3. parça doldu (ort. maliyet $185.74),orta vade,ov-2026-12-09-CRM-2,alis-df97ffda-8d6c-4a84-a019-47cf1de7d50e
