@@ -67,3 +67,4 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-10,09:30,CRM,ALIŞ,7.0,172.18,1205.26,orta vade: 2/3. parça doldu (ort. maliyet $185.74),orta vade,ov-2026-12-09-CRM-2,alis-df97ffda-8d6c-4a84-a019-47cf1de7d50e
 2026-12-10,10:21,UNP,ALIŞ,55,287.19,15795.45,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-09-UNP,alis-e121a62f-34f9-4c2d-a00f-d4104965390d
 2026-12-11,09:51,COST,ALIŞ,14,1059.35,14830.9,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-09-COST,alis-b8e57a47-47e4-4098-862e-d76c4ad1eedb
+2026-12-11,13:30,GILD,ALIŞ,94,168.12,15803.28,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-09-GILD,alis-baae5e8c-072d-4d42-a61a-d5e3608b5d38
