@@ -71,3 +71,6 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-14,09:38,COST,SATIŞ,14.0,1032.68,14457.52,stop (−%2),3 gün düşüş,8e3d697b-622b-41af-82e9-239932fd2e29,satis-cdc7f035-1958-437a-bb19-32fe9d5b9ba7
 2026-12-14,09:36,GILD,SATIŞ,94.0,162.68,15291.92,stop (−%2),3 gün düşüş,3f3aefd6-cb05-4a55-8cbe-fc480deb803e,satis-e76dcc46-d4f5-4d5b-8cdf-6f7fe61607ef
 2026-12-14,10:19,CSCO,SATIŞ,32.0,122.84,3930.88,kâr al (+%30),orta vade,738e5233-b9e5-42c9-98b7-f0b1cb3049ae,satis-447dc7de-6281-4a2f-8451-df1d2b087d1f
+2026-12-14,16:01,COP,EMİR,126,122.77,15469.02,"3 gün üst üste düştü (-8.0%), 200 gün ort. üstünde; limit = kapanış $125.28 − %2",3 gün düşüş,dip-2026-12-14-COP,emir-dip-2026-12-14-COP
+2026-12-14,16:01,CRWD,EMİR,69,222.79,15372.51,"3 gün üst üste düştü (-7.7%), 200 gün ort. üstünde; limit = kapanış $227.34 − %2",3 gün düşüş,dip-2026-12-14-CRWD,emir-dip-2026-12-14-CRWD
+2026-12-14,16:01,TJX,EMİR,22,139.85,3076.7,"1/3. parça · dipten tepeye %44 yükseliş, tepeden %25 düşüş, 59 seanstır yeni dip yok (dip $126.60), fiyat dibin %9.4 üstünde",orta vade,ov-2026-12-14-TJX-1,emir-ov-2026-12-14-TJX-1
