@@ -68,3 +68,5 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-10,10:21,UNP,ALIŞ,55,287.19,15795.45,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-09-UNP,alis-e121a62f-34f9-4c2d-a00f-d4104965390d
 2026-12-11,09:51,COST,ALIŞ,14,1059.35,14830.9,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-09-COST,alis-b8e57a47-47e4-4098-862e-d76c4ad1eedb
 2026-12-11,13:30,GILD,ALIŞ,94,168.12,15803.28,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-09-GILD,alis-baae5e8c-072d-4d42-a61a-d5e3608b5d38
+2026-12-14,09:38,COST,SATIŞ,14.0,1032.68,14457.52,stop (−%2),3 gün düşüş,8e3d697b-622b-41af-82e9-239932fd2e29,satis-cdc7f035-1958-437a-bb19-32fe9d5b9ba7
+2026-12-14,09:36,GILD,SATIŞ,94.0,162.68,15291.92,stop (−%2),3 gün düşüş,3f3aefd6-cb05-4a55-8cbe-fc480deb803e,satis-e76dcc46-d4f5-4d5b-8cdf-6f7fe61607ef
