@@ -75,3 +75,5 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-14,16:01,CRWD,EMİR,69,222.79,15372.51,"3 gün üst üste düştü (-7.7%), 200 gün ort. üstünde; limit = kapanış $227.34 − %2",3 gün düşüş,dip-2026-12-14-CRWD,emir-dip-2026-12-14-CRWD
 2026-12-14,16:01,TJX,EMİR,22,139.85,3076.7,"1/3. parça · dipten tepeye %44 yükseliş, tepeden %25 düşüş, 59 seanstır yeni dip yok (dip $126.60), fiyat dibin %9.4 üstünde",orta vade,ov-2026-12-14-TJX-1,emir-ov-2026-12-14-TJX-1
 2026-12-15,09:30,TJX,ALIŞ,22.0,138.34,3043.48,orta vade: 1/3. parça doldu (ort. maliyet $138.34),orta vade,ov-2026-12-14-TJX-1,alis-ea0ac4e9-9101-4756-aad5-2d3afd2158b3
+2026-12-15,09:35,CRWD,ALIŞ,27,222.55,6008.85,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-14-CRWD,alis-2e449309-58fb-4558-a476-cd8c1d4b1874
+2026-12-15,09:45,CRM,SATIŞ,32.0,161.88,5180.16,stop (dibin %10 altı – dip kırıldı),orta vade,eed023dd-2e5d-4795-b52c-fb407675d0d3,satis-b1869fc6-315f-42fe-953e-d0c9ed1abfc1
