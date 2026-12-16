@@ -84,3 +84,5 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-16,09:30,ISRG,ALIŞ,1.0,401.14,401.14,orta vade: 1/3. parça doldu (ort. maliyet $401.14),orta vade,ov-2026-12-15-ISRG-1,alis-67f9e249-9b9f-42a8-b7b9-1c5e144fd5d6
 2026-12-16,09:40,COP,ALIŞ,126,122.77,15469.02,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-14-COP,alis-88223cc4-1e0f-436b-8483-c8f121726804
 2026-12-16,09:31,TSLA,ALIŞ,8.0,364.29,2914.32,orta vade: 1/3. parça doldu (ort. maliyet $364.29),orta vade,ov-2026-12-15-TSLA-1,alis-a2ca710e-3e7b-453e-a005-385ba4eacf4f
+2026-12-16,16:01,CRWD,İPTAL,69,222.79,15372.51,limitli alış 2 seansta dolmadı,3 gün düşüş,dip-2026-12-14-CRWD,iptal-2e449309-58fb-4558-a476-cd8c1d4b1874
+2026-12-16,16:01,ACN,EMİR,71,216.52,15372.92,"3 gün üst üste düştü (-7.5%), 200 gün ort. üstünde; limit = kapanış $220.94 − %2",3 gün düşüş,dip-2026-12-16-ACN,emir-dip-2026-12-16-ACN
