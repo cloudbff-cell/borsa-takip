@@ -90,3 +90,5 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-17,09:33,COP,SATIŞ,126.0,125.33,15791.58,kâr al (+%2),3 gün düşüş,7c7a8301-45ee-4928-b5ba-9a630e61e2f5,satis-1fd8e81c-5de2-4ae0-9360-a178b88a6186
 2026-12-17,09:50,ACN,SATIŞ,71.0,211.45,15012.95,stop (−%2),3 gün düşüş,109ff5f0-0fb0-4af5-a043-afed8f6ae635,satis-8ec8cc18-9a13-409b-8a31-491944811e3d
 2026-12-17,14:40,PLTR,SATIŞ,20.0,194.4,3888.0,kâr al (+%30),orta vade,72d9d7b5-9349-463d-a2fe-17ea9d70e2da,satis-224dbcf8-f157-47d8-9021-9608b9b65b55
+2026-12-17,16:01,LLY,EMİR,12,1299.23,15590.76,"3 gün üst üste düştü (-2.8%), 200 gün ort. üstünde; limit = kapanış $1,325.75 − %2",3 gün düşüş,dip-2026-12-17-LLY,emir-dip-2026-12-17-LLY
+2026-12-17,16:01,JNJ,EMİR,63,247.95,15620.85,"3 gün üst üste düştü (-2.5%), 200 gün ort. üstünde; limit = kapanış $253.01 − %2",3 gün düşüş,dip-2026-12-17-JNJ,emir-dip-2026-12-17-JNJ
