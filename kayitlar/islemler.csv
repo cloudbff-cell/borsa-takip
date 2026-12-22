@@ -95,3 +95,5 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-18,09:37,LLY,ALIŞ,12,1297.0,15564.0,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-17-LLY,alis-a3db7fcd-2088-4954-af7a-07df05d983bb
 2026-12-21,16:01,JNJ,İPTAL,63,247.95,15620.85,limitli alış 2 seansta dolmadı,3 gün düşüş,dip-2026-12-17-JNJ,iptal-58298b0f-b2e8-4420-b2fa-f0b9e4294fbd
 2026-12-21,16:01,AMAT,EMİR,9,320.93,2888.37,"1/3. parça · dipten tepeye %381 yükseliş, tepeden %61 düşüş, 17 seanstır yeni dip yok (dip $289.47), fiyat dibin %9.8 üstünde",orta vade,ov-2026-12-21-AMAT-1,emir-ov-2026-12-21-AMAT-1
+2026-12-22,09:31,LLY,SATIŞ,12.0,1343.04,16116.48,kâr al (+%2),3 gün düşüş,414d9f31-71bf-41df-84cf-113e766eaef3,satis-97f71724-f31d-4426-8e44-6292382c47a1
+2026-12-22,09:30,AMAT,ALIŞ,1.0,294.84,294.84,orta vade: 1/3. parça doldu (ort. maliyet $294.84),orta vade,ov-2026-12-21-AMAT-1,alis-50502612-5d17-4574-8dc0-3bc7b5800f7a
