@@ -100,3 +100,6 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-28,16:01,AMAT,EMİR,10,307.03,3070.3,"3/3. parça · dipten tepeye %381 yükseliş, tepeden %61 düşüş, 21 seanstır yeni dip yok (dip $289.47), fiyat dibin %5.0 üstünde",orta vade,ov-2026-12-28-AMAT-3,emir-ov-2026-12-28-AMAT-3
 2026-12-29,09:30,AMAT,ALIŞ,10.0,301.0,3010.0,orta vade: 3/3. parça doldu (ort. maliyet $297.97),orta vade,ov-2026-12-28-AMAT-3,alis-1e17f354-305a-4d72-a3ba-ed3c8519c16c
 2026-12-30,09:32,CRWD,SATIŞ,27.0,272.12,7347.24,süre doldu (10 seans),3 gün düşüş,d5b597b2-acb2-4520-a513-cf70351a6715,satis-fd5ed0a3-f595-4828-b6eb-6123871e2789
+2026-12-30,16:01,META,EMİR,22,691.09,15203.98,"3 gün üst üste düştü (-4.3%), 200 gün ort. üstünde; limit = kapanış $705.19 − %2",3 gün düşüş,dip-2026-12-30-META,emir-dip-2026-12-30-META
+2026-12-30,16:01,HD,EMİR,49,317.72,15568.28,"3 gün üst üste düştü (-2.5%), 200 gün ort. üstünde; limit = kapanış $324.20 − %2",3 gün düşüş,dip-2026-12-30-HD,emir-dip-2026-12-30-HD
+2026-12-30,16:01,WELL,EMİR,61,256.49,15645.89,"3 gün üst üste düştü (-1.9%), 200 gün ort. üstünde; limit = kapanış $261.72 − %2",3 gün düşüş,dip-2026-12-30-WELL,emir-dip-2026-12-30-WELL
