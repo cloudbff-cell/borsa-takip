@@ -103,3 +103,4 @@ tarih,saat,sembol,islem,adet,fiyat,tutar,neden,strateji,emir_id,anahtar
 2026-12-30,16:01,META,EMİR,22,691.09,15203.98,"3 gün üst üste düştü (-4.3%), 200 gün ort. üstünde; limit = kapanış $705.19 − %2",3 gün düşüş,dip-2026-12-30-META,emir-dip-2026-12-30-META
 2026-12-30,16:01,HD,EMİR,49,317.72,15568.28,"3 gün üst üste düştü (-2.5%), 200 gün ort. üstünde; limit = kapanış $324.20 − %2",3 gün düşüş,dip-2026-12-30-HD,emir-dip-2026-12-30-HD
 2026-12-30,16:01,WELL,EMİR,61,256.49,15645.89,"3 gün üst üste düştü (-1.9%), 200 gün ort. üstünde; limit = kapanış $261.72 − %2",3 gün düşüş,dip-2026-12-30-WELL,emir-dip-2026-12-30-WELL
+2026-12-31,09:42,HD,ALIŞ,49,317.69,15566.81,3 gün düşüş: limitli alış emri doldu,3 gün düşüş,dip-2026-12-30-HD,alis-5ec2b137-d83d-48fe-9043-a409b4c6d94b
